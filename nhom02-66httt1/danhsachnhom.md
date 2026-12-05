@@ -3,8 +3,8 @@
 ## 1. Thông Tin Chung
 
 - **Tên nhóm:** nhom02-66httt1
-- **Tên lớp học phần:** CSE392
-- **Tên đề tài / dự án:** [Điền tên đề tài đồ án / dự án CNTT]
+- **Tên lớp học phần:** CSE392- Quản lý dự án Công nghệ thông tin
+- **Tên đề tài / dự án:** Xây dựng hệ thống AI Agent phân tích xu hướng ngành nghề cho học sinh THPT và sinh viên
 - **Giảng viên hướng dẫn:** Đỗ Cường
 
 ---
@@ -14,10 +14,10 @@
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
 | 1 | Nguyễn Hữu Hồng Sơn | 2451160823 | 66HTTT1 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | sonn62420@gmail.com |
-| 2 | Nguyễn Tuấn Dũng | 2451160761 | 66HTTT1 | Thành viên (Dev/QA) | [Điền nhiệm vụ phân công] | 100% | codentd18925@gmail.com |
-| 3 | Nguyễn Đức Tùng Lâm | 2451160802 | 66HTTT1 | Thành viên (Dev/QA) | [Điền nhiệm vụ phân công] | 100% | ndtlam25012006@gmail.com |
-| 4 | Giáp Văn Hùng | 2451160786 | 66HTTT1 | Thành viên (Dev/QA) | [Điền nhiệm vụ phân công] | 100% | hiuvan809@gmail.com |
-| 5 | Nguyễn Quang Thực | 2451160834 | 66HTTT1 | Thành viên (Dev/QA) | [Điền nhiệm vụ phân công] | 100% | quangthuc2312@gmail.com |
+| 2 | Nguyễn Tuấn Dũng | 2451160761 | 66HTTT1 | Thành viên (BA) | Phân tích yêu cầu, xác định phạm vi dự án, đặc tả chức năng và thiết kế luồng tư vấn hướng nghiệp | 100% | codentd18925@gmail.com |
+| 3 | Nguyễn Đức Tùng Lâm | 2451160802 | 66HTTT1 | Thành viên (Dev - AI/Backend) | Thiết kế kiến trúc AI Agent, thu thập và xử lý dữ liệu xu hướng ngành nghề, phát triển API backend | 100% | ndtlam25012006@gmail.com |
+| 4 | Giáp Văn Hùng | 2451160786 | 66HTTT1 | Thành viên (Dev - Frontend/UI) | Thiết kế giao diện người dùng (UI/UX), xây dựng giao diện web và tích hợp kết nối API | 100% | hiuvan809@gmail.com |
+| 5 | Nguyễn Quang Thực | 2451160834 | 66HTTT1 | Thành viên (QA/Tester) | Lập kế hoạch kiểm thử, viết test case, kiểm thử hệ thống, quản lý rủi ro và tổng hợp báo cáo | 100% | quangthuc2312@gmail.com |
 
 ---
 
