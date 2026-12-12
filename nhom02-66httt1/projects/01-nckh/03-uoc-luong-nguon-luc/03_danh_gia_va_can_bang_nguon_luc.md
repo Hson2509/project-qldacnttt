@@ -106,25 +106,25 @@ Nhóm áp dụng đồng thời **2 kỹ thuật tối ưu**:
 
 ## 5. Bảng Dữ Liệu Đồng Bộ Lên GitHub Projects (Task 02)
 
-Dưới đây là thông số chuẩn hóa để PM cập nhật lại trường **`Estimate`**, **`Assignees`**, **`Start Date`** và **`Target Date`** (theo mốc Tuần 1 → Tuần 12) trên **GitHub Projects**:
+Dưới đây là thông số chuẩn hóa để PM cập nhật lại trường **`Estimate`**, **`Assignees`**, **`Start Date`** và **`Target Date`** (quy đổi theo ngày dương lịch trên **GitHub Projects**, tính từ `2026-12-12` cho 12 tuần):
 
 | Mã WBS | Tiêu đề Issue tương ứng | `Estimate` (`E` - giờ) | `Assignees` (sau cân bằng) | `Start Date` | `Target Date` |
 | :---: | :--- | :---: | :--- | :---: | :---: |
-| **1.1.1** | Xác định mục tiêu, phạm vi và kế hoạch | `14.0` | Sơn | Tuần 1 | Tuần 1 |
-| **1.1.2** | Thiết lập môi trường làm việc nhóm & Git | `9.0` | Sơn | Tuần 1 | Tuần 2 |
-| **1.1.3** | Giám sát tiến độ, rủi ro và phạm vi | `24.0` | Thực | Tuần 1 | Tuần 12 |
-| **1.2.1** | Nghiên cứu tổng quan & mô hình liên quan | `19.0` | Sơn *(Lâm `C`)* | Tuần 1 | Tuần 3 |
-| **1.2.2** | Thu thập yêu cầu & viết đặc tả SRS | `27.0` | Dũng | Tuần 2 | Tuần 3 |
-| **1.2.3** | Thiết kế kiến trúc hệ thống & CSDL | `23.0` | Lâm | Tuần 2 | Tuần 3 |
-| **1.3.1** | Xây dựng công cụ & thu thập dữ liệu | `24.0` | Thực (`14h`), Sơn (`10h`) | Tuần 3 | Tuần 4 |
-| **1.3.2** | Làm sạch, chuẩn hóa & gán nhãn 15 ngành | `31.0` | Dũng | Tuần 4 | Tuần 5 |
-| **1.3.3** | Tạo embedding và nạp Vector Database | `17.0` | Dũng (`14h`), Lâm (`3h`) | Tuần 5 | Tuần 5 |
-| **1.4.1** | Xây dựng các Tools cho AI Agent | `25.0` | Lâm | Tuần 6 | Tuần 7 |
-| **1.4.2** | Lập trình điều phối AI Agent (RAG) | `34.0` | Lâm | Tuần 7 | Tuần 9 |
-| **1.4.3** | Phát triển RESTful API Backend | `23.0` | Lâm (`13h`), Hùng (`10h`) | Tuần 7 | Tuần 9 |
-| **1.5.1** | Thiết kế Wireframe và UI/UX Prototype | `19.0` | Hùng | Tuần 4 | Tuần 5 |
-| **1.5.2** | Xây dựng Dashboard xu hướng ngành nghề | `27.0` | Hùng | Tuần 6 | Tuần 8 |
-| **1.5.3** | Xây dựng giao diện Chat AI & tích hợp API | `31.0` | Hùng | Tuần 8 | Tuần 10 |
-| **1.6.1** | Lập kế hoạch và thực thi kiểm thử | `30.0` | Thực | Tuần 8 | Tuần 11 |
-| **1.6.2** | Khảo sát thực nghiệm >= 50 người dùng | `23.0` | Thực (`12h`), Dũng (`11h`) | Tuần 10 | Tuần 11 |
-| **1.6.3** | Hoàn thiện báo cáo NCKH và bàn giao | `33.0` | Sơn *(cả nhóm `R/C`)* | Tuần 10 | Tuần 12 |
+| **1.1.1** | Xác định mục tiêu, phạm vi và kế hoạch | `14.0` | Sơn | `2026-12-12` *(Tuần 1)* | `2026-12-18` *(Tuần 1)* |
+| **1.1.2** | Thiết lập môi trường làm việc nhóm & Git | `9.0` | Sơn | `2026-12-12` *(Tuần 1)* | `2026-12-25` *(Tuần 2)* |
+| **1.1.3** | Giám sát tiến độ, rủi ro và phạm vi | `24.0` | Thực | `2026-12-12` *(Tuần 1)* | `2027-03-05` *(Tuần 12)* |
+| **1.2.1** | Nghiên cứu tổng quan & mô hình liên quan | `19.0` | Sơn *(Lâm `C`)* | `2026-12-12` *(Tuần 1)* | `2027-01-01` *(Tuần 3)* |
+| **1.2.2** | Thu thập yêu cầu & viết đặc tả SRS | `27.0` | Dũng | `2026-12-19` *(Tuần 2)* | `2027-01-01` *(Tuần 3)* |
+| **1.2.3** | Thiết kế kiến trúc hệ thống & CSDL | `23.0` | Lâm | `2026-12-19` *(Tuần 2)* | `2027-01-01` *(Tuần 3)* |
+| **1.3.1** | Xây dựng công cụ & thu thập dữ liệu | `24.0` | Thực (`14h`), Sơn (`10h`) | `2026-12-26` *(Tuần 3)* | `2027-01-08` *(Tuần 4)* |
+| **1.3.2** | Làm sạch, chuẩn hóa & gán nhãn 15 ngành | `31.0` | Dũng | `2027-01-02` *(Tuần 4)* | `2027-01-15` *(Tuần 5)* |
+| **1.3.3** | Tạo embedding và nạp Vector Database | `17.0` | Dũng (`14h`), Lâm (`3h`) | `2027-01-09` *(Tuần 5)* | `2027-01-15` *(Tuần 5)* |
+| **1.4.1** | Xây dựng các Tools cho AI Agent | `25.0` | Lâm | `2027-01-16` *(Tuần 6)* | `2027-01-29` *(Tuần 7)* |
+| **1.4.2** | Lập trình điều phối AI Agent (RAG) | `34.0` | Lâm | `2027-01-23` *(Tuần 7)* | `2027-02-12` *(Tuần 9)* |
+| **1.4.3** | Phát triển RESTful API Backend | `23.0` | Lâm (`13h`), Hùng (`10h`) | `2027-01-23` *(Tuần 7)* | `2027-02-12` *(Tuần 9)* |
+| **1.5.1** | Thiết kế Wireframe và UI/UX Prototype | `19.0` | Hùng | `2027-01-02` *(Tuần 4)* | `2027-01-15` *(Tuần 5)* |
+| **1.5.2** | Xây dựng Dashboard xu hướng ngành nghề | `27.0` | Hùng | `2027-01-16` *(Tuần 6)* | `2027-02-05` *(Tuần 8)* |
+| **1.5.3** | Xây dựng giao diện Chat AI & tích hợp API | `31.0` | Hùng | `2027-01-30` *(Tuần 8)* | `2027-02-19` *(Tuần 10)* |
+| **1.6.1** | Lập kế hoạch và thực thi kiểm thử | `30.0` | Thực | `2027-01-30` *(Tuần 8)* | `2027-02-26` *(Tuần 11)* |
+| **1.6.2** | Khảo sát thực nghiệm >= 50 người dùng | `23.0` | Thực (`12h`), Dũng (`11h`) | `2027-02-13` *(Tuần 10)* | `2027-02-26` *(Tuần 11)* |
+| **1.6.3** | Hoàn thiện báo cáo NCKH và bàn giao | `33.0` | Sơn *(cả nhóm `R/C`)* | `2027-02-13` *(Tuần 10)* | `2027-03-05` *(Tuần 12)* |
