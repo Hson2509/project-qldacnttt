@@ -28,15 +28,15 @@
 | **1.1.1** | Xác định mục tiêu, phạm vi và kế hoạch tổng thể | **A / R** | **R** | C | C | C |
 | **1.1.2** | Thiết lập môi trường làm việc nhóm & quy chuẩn Git | **A / R** | I | C | C | I |
 | **1.1.3** | Giám sát tiến độ, rủi ro và kiểm soát thay đổi phạm vi | **A** | C | I | I | **R** |
-| **1.2.1** | Nghiên cứu tổng quan & mô hình AI Agent liên quan | **A** | C | **R** | I | I |
+| **1.2.1** | Nghiên cứu tổng quan & mô hình AI Agent liên quan | **A / R** | C | C | I | I |
 | **1.2.2** | Thu thập yêu cầu & viết đặc tả SRS | **A** | **R** | C | C | C |
 | **1.2.3** | Thiết kế kiến trúc hệ thống & CSDL | **A** | C | **R** | C | I |
-| **1.3.1** | Xây dựng công cụ thu thập dữ liệu tuyển dụng | **A** | C | **R** | I | I |
+| **1.3.1** | Xây dựng công cụ thu thập dữ liệu tuyển dụng | **A / R** | C | C | I | **R** |
 | **1.3.2** | Làm sạch, chuẩn hóa và gán nhãn 15 nhóm ngành | **A** | **R** | C | I | C |
-| **1.3.3** | Tạo embedding và nạp dữ liệu vào Vector Database | **A** | I | **R** | I | I |
+| **1.3.3** | Tạo embedding và nạp dữ liệu vào Vector Database | **A** | **R** | **R** | I | I |
 | **1.4.1** | Xây dựng các Tools phân tích xu hướng & Skill Gap | **A** | C | **R** | I | C |
 | **1.4.2** | Lập trình điều phối AI Agent (RAG + Reasoning) | **A** | C | **R** | I | C |
-| **1.4.3** | Phát triển RESTful API Backend | **A** | I | **R** | C | C |
+| **1.4.3** | Phát triển RESTful API Backend | **A** | I | **R** | **R** | C |
 | **1.5.1** | Thiết kế Wireframe và UI/UX Prototype | **A** | C | I | **R** | C |
 | **1.5.2** | Xây dựng Dashboard trực quan hóa xu hướng ngành nghề | **A** | C | C | **R** | I |
 | **1.5.3** | Xây dựng giao diện Chat AI & tích hợp Backend API | **A** | I | C | **R** | C |
@@ -50,11 +50,11 @@
 
 | STT | Thành viên | Vai trò chính | Số gói `A` | Số gói `R` | Số gói `C` | Số gói `I` | Tổng gói tham gia |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | **Nguyễn Hữu Hồng Sơn** | Nhóm trưởng (PM) | 18 | 3 | 0 | 0 | 18 / 18 |
-| 2 | **Nguyễn Tuấn Dũng** | Phân tích nghiệp vụ (BA) | 0 | 5 | 9 | 4 | 18 / 18 |
-| 3 | **Nguyễn Đức Tùng Lâm** | Phát triển AI Agent & Backend | 0 | 8 | 7 | 3 | 18 / 18 |
-| 4 | **Giáp Văn Hùng** | Thiết kế UI/UX & Frontend | 0 | 4 | 6 | 8 | 18 / 18 |
-| 5 | **Nguyễn Quang Thực** | Kiểm thử (QA) & Kiểm soát hồ sơ | 0 | 4 | 8 | 6 | 18 / 18 |
+| 1 | **Nguyễn Hữu Hồng Sơn** | Nhóm trưởng (PM) | 18 | 5 | 0 | 0 | 18 / 18 |
+| 2 | **Nguyễn Tuấn Dũng** | Phân tích nghiệp vụ (BA) | 0 | 6 | 9 | 3 | 18 / 18 |
+| 3 | **Nguyễn Đức Tùng Lâm** | Phát triển AI Agent & Backend | 0 | 6 | 9 | 3 | 18 / 18 |
+| 4 | **Giáp Văn Hùng** | Thiết kế UI/UX & Frontend | 0 | 5 | 5 | 8 | 18 / 18 |
+| 5 | **Nguyễn Quang Thực** | Kiểm thử (QA) & Kiểm soát hồ sơ | 0 | 5 | 8 | 5 | 18 / 18 |
 
 ---
 
