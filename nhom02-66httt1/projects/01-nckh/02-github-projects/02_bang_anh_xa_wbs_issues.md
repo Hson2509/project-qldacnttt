@@ -107,8 +107,15 @@ Nhằm kiểm chứng quy trình vận hành khép kín trên GitHub Projects:
 5. **Hoàn thành (`Done`):** PM kiểm tra tiêu chí nghiệm thu, tick `- [x]` trên checklist của Issue `#7` và chuyển thẻ sang `Done`.
 
 ### 4.2. Theo dõi Issue Change Request (`[CR-01]`)
-*(Hiện tại trên tab Issues chưa có Issue `[CR-01]`; sẽ bổ sung mã `#<id>` ngay khi QA `@quangthuc2312-collab` khởi tạo trên GitHub.)*
+Theo dõi vòng đời xử lý yêu cầu thay đổi phạm vi (`CR-01`) thực tế trên kho `Hson2509/project-qldacnttt`:
+1. **Khởi tạo (`Todo`):** Issue [`#21`](https://github.com/Hson2509/project-qldacnttt/issues/21) với tiêu đề `[CR-01] Yêu cầu thay đổi/bổ sung phạm vi kiểm thử và đối chiếu dữ liệu phục vụ đánh giá hệ thống` đã được QA (`@quangthuc2312-collab`) khởi tạo trên GitHub, gắn nhãn `type:change-request`, liên kết các gói WBS `1.1.3` / `1.6.1` / `1.6.2` và đặt ở trạng thái `Todo` *(Chờ PM xử lý)*.
+2. **Tiếp nhận & đánh giá (`Todo` → `In progress` / `In review/Testing`):** PM (`@Hson2509`) tiếp nhận Issue `#21`, chuyển sang `In progress` để phân tích tác động của `CR-01` đến phạm vi, tiến độ và khối lượng kiểm thử/đối chiếu dữ liệu của các gói `1.1.3`, `1.6.1`, `1.6.2`; sau đó chuyển sang `In review/Testing` để rà soát phương án điều chỉnh cùng nhóm.
+3. **Quyết định & cập nhật (`In review/Testing` → `Done`):** Khi PM (`@Hson2509`) chốt quyết định phê duyệt/từ chối và cập nhật đồng bộ tài liệu phạm vi cùng các Issue WBS liên quan, PM ghi nhận kết quả xử lý trên Issue `#21` và chuyển trạng thái sang `Done` (`Closed`).
+4. **Liên kết commit (`Refs #21`):** Mọi commit cập nhật tài liệu phạm vi, kế hoạch kiểm thử hoặc bảng theo dõi liên quan tới `CR-01` trên nhánh `nhom02-66httt1` đều gắn tham chiếu theo cú pháp chuẩn:
+   ```bash
+   git commit -m "docs(nhom02-66httt1): [task02] cap nhat theo doi xu ly CR-01 (Refs #21)"
+   ```
 
-| Mã CR | Mã Issue trên GitHub | Tiêu đề Issue | Gói WBS liên quan | Người đề xuất | Người xử lý / đóng | Trạng thái (`Status`) |
-| :---: | :---: | :--- | :---: | :--- | :--- | :---: |
-| `CR-01` | `#<chưa tạo>` | `[CR-01] ...` | `—` | `@quangthuc2312-collab` | `@Hson2509` | `Chưa khởi tạo trên GitHub` |
+| Mã CR | Mã Issue trên GitHub | Tiêu đề Issue | Nhãn (`Label`) | Gói WBS liên quan | Người đề xuất | Người xử lý / đóng | Trạng thái (`Status`) |
+| :---: | :---: | :--- | :---: | :---: | :--- | :--- | :---: |
+| `CR-01` | [`#21`](https://github.com/Hson2509/project-qldacnttt/issues/21) | `[CR-01] Yêu cầu thay đổi/bổ sung phạm vi kiểm thử và đối chiếu dữ liệu phục vụ đánh giá hệ thống` | `type:change-request` | `1.1.3` / `1.6.1` / `1.6.2` | `@quangthuc2312-collab` | `@Hson2509` | `Todo` *(Chờ PM xử lý)* |
