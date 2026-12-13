@@ -5,11 +5,6 @@
 - **Nhóm thực hiện:** `nhom02-66httt1`
 - **Học phần:** CSE392 - Quản lý dự án Công nghệ thông tin
 - **Giảng viên hướng dẫn:** ThS. Đỗ Cường
-- **Người phụ trách khung tài liệu:** Nguyễn Tuấn Dũng (MSV: `2451160761` - Thành viên / BA - GitHub: `@nguyentuandung-coder`)
-- **Người phê duyệt (`A`):** Nguyễn Hữu Hồng Sơn (MSV: `2451160823` - Nhóm trưởng / PM - GitHub: `@Hson2509`)
-- **Liên kết GitHub Project:** [`[QLDACNTT] nhom02-66httt1 (Nhom_02)`](https://github.com/users/Hson2509/projects/13)
-- **Liên kết Tab Issues:** [`Hson2509/project-qldacnttt/issues`](https://github.com/Hson2509/project-qldacnttt/issues)
-
 ---
 
 ## 1. Quy Ước Truy Vết Và Đồng Bộ Dữ Liệu
