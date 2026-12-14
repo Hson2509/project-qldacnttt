@@ -61,9 +61,9 @@ Nhằm kiểm chứng quy trình vận hành khép kín trên kho `Hson2509/proj
 - **Đường dẫn Issue:** [`https://github.com/Hson2509/project-qldacnttt/issues/21`](https://github.com/Hson2509/project-qldacnttt/issues/21)
 - **Thông số thiết lập:** Tiêu đề `[CR-01] Yêu cầu thay đổi/bổ sung phạm vi kiểm thử và đối chiếu dữ liệu phục vụ đánh giá hệ thống` · Nhãn `type:change-request` · Gói WBS liên quan `1.1.3` / `1.6.1` / `1.6.2` · Người đề xuất `@quangthuc2312-collab` · Người xử lý/đóng `@Hson2509`.
 - **Chi tiết từng bước vòng đời:**
-  1. **Bước 1 — Khởi tạo (`Todo`):** QA (`@quangthuc2312-collab`) tạo Issue `#21` trên kho `Hson2509/project-qldacnttt`, gắn nhãn `type:change-request`, liên kết 3 gói WBS chịu ảnh hưởng (`1.1.3` / `1.6.1` / `1.6.2`) và đặt ở trạng thái `Todo` *(Chờ PM xử lý)*.
-  2. **Bước 2 — Tiếp nhận & đánh giá (`Todo` → `In progress` / `In review/Testing`):** PM (`@Hson2509`) tiếp nhận Issue `#21`, kéo sang `In progress` để phân tích tác động của `CR-01` đến phạm vi, tiến độ và khối lượng kiểm thử/đối chiếu dữ liệu; sau đó chuyển sang `In review/Testing` để rà soát phương án điều chỉnh cùng QA và các thành viên liên quan.
-  3. **Bước 3 — Quyết định & cập nhật (`In review/Testing` → `Done`):** PM (`@Hson2509`) chốt quyết định phê duyệt/từ chối/hoãn trên Issue `#21`, đồng bộ tài liệu kiểm soát phạm vi (`05_kiem_soat_pham_vi.md`) và các Issue WBS liên quan (`#5`, `#15`, `#16`), rồi chuyển thẻ sang `Done` (`Closed`).
+  1. **Bước 1 — Khởi tạo (`Todo`):** QA (`@quangthuc2312-collab`) tạo Issue `#21` trên kho `Hson2509/project-qldacnttt`, gắn nhãn `type:change-request`, liên kết 3 gói WBS chịu ảnh hưởng (`1.1.3` / `1.6.1` / `1.6.2`) và đặt ở trạng thái `Todo`.
+  2. **Bước 2 — Tiếp nhận & đánh giá (`Todo` → `In progress` → `In review/Testing`):** PM (`@Hson2509`) tiếp nhận Issue `#21`, phân loại **Mức 1 (Nhỏ)** và cùng QA đánh giá tác động (không làm thay đổi mốc 12 tuần `2027-03-05`, hấp thụ trong quỹ dự phòng hiện có).
+  3. **Bước 3 — Phê duyệt & cập nhật (`In review/Testing` → `Done`):** PM (`@Hson2509`) chính thức **Chấp nhận (`Approved`)** `CR-01` trên Issue `#21`, bổ sung tiêu chí kiểm thử đối chiếu dữ liệu vào checklist của `#5`, `#15`, `#16`, ghi nhận Change Log tại `05_kiem_soat_pham_vi.md` và chuyển `#21` sang `Done` (`Closed`).
   4. **Bước 4 — Liên kết commit (`Refs #21`):** Mọi commit cập nhật tài liệu phạm vi, kế hoạch kiểm thử hoặc bảng theo dõi liên quan đến `CR-01` trên nhánh `nhom02-66httt1` sử dụng cú pháp tham chiếu chuẩn `Refs #21`:
      ```bash
      git commit -m "docs(nhom02-66httt1): [task02] cap nhat theo doi xu ly CR-01 (Refs #21)"
@@ -84,7 +84,7 @@ Nhằm kiểm chứng quy trình vận hành khép kín trên kho `Hson2509/proj
 | **Gói WBS liên quan** | `1.1.3` ([`#5`](https://github.com/Hson2509/project-qldacnttt/issues/5)) · `1.6.1` ([`#15`](https://github.com/Hson2509/project-qldacnttt/issues/15)) · `1.6.2` ([`#16`](https://github.com/Hson2509/project-qldacnttt/issues/16)) |
 | **Người đề xuất** | `@quangthuc2312-collab` *(Nguyễn Quang Thực — QA/Tester)* |
 | **Người xử lý / phê duyệt / đóng** | `@Hson2509` *(Nguyễn Hữu Hồng Sơn — PM)* |
-| **Trạng thái hiện tại** | **`Todo`** *(`Open` — Chờ PM `@Hson2509` xem xét và ra quyết định)* |
+| **Trạng thái hiện tại** | **`Done`** *(`Closed — Đã phê duyệt Approved ngày 2026-12-14`)* |
 
 ### 3.2. Phân tích tác động sơ bộ từ phía QA
 Tham chiếu quy trình 5 bước xử lý CR tại `../01-pham-vi-du-an/05_kiem_soat_pham_vi.md`:
@@ -94,15 +94,12 @@ Tham chiếu quy trình 5 bước xử lý CR tại `../01-pham-vi-du-an/05_kiem
   - `1.6.2` (`#16` — `23.0h`): Điều chỉnh tiêu chí đối chiếu số liệu khảo sát thực nghiệm (`>= 50` người dùng, mức hài lòng `>= 80%`) phục vụ đánh giá tổng thể.
 - **Đánh giá sơ bộ tiến độ & nguồn lực:** Nếu được phân loại ở **Mức 1 (Nhỏ)** hoặc **Mức 2 (Trung bình)** trong ngưỡng hấp thụ của quỹ dự phòng (`+65.0h` = `15% E`), nhóm có thể giữ nguyên mốc tổng 12 tuần (`2027-03-05`) mà không làm trễ hạn bàn giao `1.6.3` (`#20`).
 
-### 3.3. Các bước & đề xuất xử lý tiếp theo
-1. **Tiếp nhận & phân cấp thẩm quyền (PM `@Hson2509` — Hạn khuyến nghị: 24–48 giờ):**
-   - Chuyển Issue `#21` từ `Todo` → `In progress` trên Project `Nhom_02`.
-   - Xác định cấp độ CR theo Ma trận CCB (Mức 1: PM duyệt trực tiếp trong 24h; Mức 2: Hội đồng CCB nội bộ 5 thành viên duyệt trong 48h).
-2. **Đánh giá tác động kỹ thuật & giờ công (QA `@quangthuc2312-collab` chủ trì cùng BA `@nguyentuandung-coder` & AI/BE `@ndtlam25012006-hue`):**
-   - Lượng hóa số test case / tiêu chí đối chiếu dữ liệu bổ sung và kiểm tra xem `Estimate` của `1.1.3` (`24.0h`), `1.6.1` (`30.0h`), `1.6.2` (`23.0h`) có cần điều chỉnh hay giữ nguyên trong phạm vi cân bằng tải hiện tại.
-   - Chuyển Issue `#21` sang `In review/Testing` sau khi hoàn tất phần bình luận phân tích tác động.
-3. **Ra quyết định & cập nhật hồ sơ đồng bộ (PM `@Hson2509`):**
-   - Ghi nhận quyết định chính thức (`Approved` / `Rejected` / `Deferred`) trực tiếp trên Issue `#21`.
-   - Nếu `Approved`: cập nhật dòng ghi nhận `CR-01` vào Mục 6 (*Change Request Log*) của `../01-pham-vi-du-an/05_kiem_soat_pham_vi.md`, cập nhật checklist nghiệm thu tại `#5`, `#15`, `#16` và bảng `02_bang_anh_xa_wbs_issues.md` (commit kèm `Refs #21`).
-4. **Xác minh hoàn tất & đóng Issue (QA `@quangthuc2312-collab` & PM `@Hson2509`):**
-   - QA kiểm tra chéo tài liệu và các Issue liên quan đã được cập nhật nhất quán trên nhánh `nhom02-66httt1`; PM chuyển Issue `#21` sang `Done` (`Closed`).
+### 3.3. Kết quả phê duyệt & đồng bộ thực thi (Đã hoàn tất)
+1. **Quyết định của PM (`@Hson2509`) — Ngày `2026-12-14`:**
+   - Phân cấp thẩm quyền CCB: **Mức 1 (Nhỏ)** — **Chấp nhận (`Approved`)** `CR-01`.
+   - Không làm tăng `Estimate` tổng (`433.0h`) và giữ nguyên mốc hoàn thành 12 tuần (`2027-03-05`).
+2. **Cập nhật hồ sơ & Issue liên quan (`Refs #21`):**
+   - Đã ghi nhận `CR-01` trạng thái `Đã đóng (Approved)` vào Mục 6 (*Change Request Log*) của `../01-pham-vi-du-an/05_kiem_soat_pham_vi.md`.
+   - Bổ sung tiêu chí đối chiếu tính khớp dữ liệu sạch (`>= 5.000` mẫu, `15` ngành, Vector DB) vào checklist nghiệm thu của 3 Issue liên quan: `#5` (`1.1.3`), `#15` (`1.6.1`) và `#16` (`1.6.2`).
+3. **Đóng Issue (`Done`):**
+   - PM (`@Hson2509`) bình luận xác nhận phê duyệt trên Issue `#21` và chuyển trạng thái sang **`Done`** (*Close as completed*).
