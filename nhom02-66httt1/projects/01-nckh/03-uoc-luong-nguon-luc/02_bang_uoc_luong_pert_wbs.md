@@ -9,7 +9,7 @@
 
 ## 1. Phương Pháp Và Quy Ước Ước Lượng (Bottom-Up + PERT 3 Điểm)
 
-Toàn bộ **18 gói công việc WBS Cấp 3** (`1.1.1` đến `1.6.3`) được ước lượng theo phương pháp **PERT 3 điểm (Three-Point Estimation)** kết hợp tổng hợp **Bottom-Up**, bao gồm đầy đủ các công việc ẩn (họp tuần, làm sạch dữ liệu, tích hợp API, kiểm thử, sửa lỗi, viết báo cáo và chuẩn bị slide bảo vệ):
+Toàn bộ **18 gói công việc WBS Cấp 3** (`1.1.1` đến `1.6.3`) được ước lượng theo phương pháp **PERT 3 điểm (Three-Point Estimation)** kết hợp tổng hợp **Bottom-Up**, bao gồm đầy đủ **6 nhóm công việc ẩn** thường bị bỏ quên (họp định kỳ và họp xử lý rủi ro; thu thập, làm sạch và gán nhãn dữ liệu; tích hợp các thành phần/API; kiểm thử, sửa lỗi *bug fixing* và chỉnh sửa tài liệu; viết báo cáo NCKH; chuẩn bị slide và kịch bản bảo vệ):
 
 - **$O$ (Optimistic):** Giờ công ước lượng trong điều kiện thuận lợi nhất.
 - **$M$ (Most Likely):** Giờ công ước lượng khả dĩ nhất trong điều kiện thực tế.
@@ -30,7 +30,7 @@ Toàn bộ **18 gói công việc WBS Cấp 3** (`1.1.1` đến `1.6.3`) đượ
 | :---: | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **1.1.1** | Xác định mục tiêu, phạm vi và kế hoạch | M1 | Nguyễn Hữu Hồng Sơn | 10 | 14 | 18 | **14.0** | 1.33 | Thấp | Soạn 5 tài liệu phạm vi (`01`–`05`), WBS 18 gói, RACI & biểu đồ lịch trình 12 tuần (~2.5–3h/tài liệu). |
 | **1.1.2** | Thiết lập môi trường làm việc nhóm | M1 | Nguyễn Hữu Hồng Sơn | 6 | 8 | 16 | **9.0** | 1.67 | Thấp | Cấu hình kho Fork, nhánh `nhom02-66httt1`, GitHub Projects (18 Issues, 4 Milestones) và hướng dẫn thành viên. |
-| **1.1.3** | Giám sát tiến độ, rủi ro và phạm vi | M1–M4 | Nguyễn Quang Thực | 18 | 24 | 30 | **24.0** | 2.00 | Thấp | **Công việc ẩn:** Họp nhóm định kỳ 12 tuần (1h/tuần × 12) + cập nhật sổ rủi ro, Change Log và rà soát tiến độ. |
+| **1.1.3** | Giám sát tiến độ, rủi ro và phạm vi | M1–M4 | Nguyễn Quang Thực | 18 | 24 | 30 | **24.0** | 2.00 | Thấp | **Công việc ẩn:** Họp nhóm định kỳ 12 tuần (1h/tuần × 12), họp xử lý rủi ro, cập nhật sổ rủi ro, Change Log và rà soát tiến độ. |
 | **1.2.1** | Nghiên cứu tổng quan & mô hình liên quan | M1 | Nguyễn Đức Tùng Lâm | 14 | 18 | 28 | **19.0** | 2.33 | Thấp | Đọc và tổng hợp ~10–12 bài báo/tài liệu về AI Agent, RAG, hệ thống hướng nghiệp để viết chương Tổng quan NCKH. |
 | **1.2.2** | Thu thập yêu cầu & viết đặc tả SRS | M1 | Nguyễn Tuấn Dũng | 20 | 26 | 38 | **27.0** | 3.00 | Trung bình | Khảo sát nhu cầu sơ bộ, thiết kế Use Case cho 3 luồng nghiệp vụ chính, đặc tả API/UI và rà soát 2 vòng. |
 | **1.2.3** | Thiết kế kiến trúc hệ thống & CSDL | M1 | Nguyễn Đức Tùng Lâm | 16 | 22 | 34 | **23.0** | 3.00 | Trung bình | Thiết kế kiến trúc 4 tầng, lược đồ ERD (PostgreSQL/SQLite), cấu trúc chỉ mục Vector DB và luồng Tool-calling. |
@@ -43,9 +43,9 @@ Toàn bộ **18 gói công việc WBS Cấp 3** (`1.1.1` đến `1.6.3`) đượ
 | **1.5.1** | Thiết kế Wireframe và UI/UX Prototype | M3 | Giáp Văn Hùng | 14 | 18 | 28 | **19.0** | 2.33 | Thấp | Thiết kế Wireframe 4 màn hình chính (Landing, Dashboard, Form hồ sơ, Chat AI) trên Figma/Canva cho Desktop & Mobile. |
 | **1.5.2** | Xây dựng Dashboard xu hướng ngành nghề | M3 | Giáp Văn Hùng | 20 | 26 | 38 | **27.0** | 3.00 | Trung bình | Lập trình giao diện Dashboard, bộ lọc 15 nhóm ngành, KPI cards và biểu đồ tương tác (Chart.js/Recharts) Responsive. |
 | **1.5.3** | Xây dựng giao diện Chat AI & tích hợp API | M3 | Giáp Văn Hùng | 22 | 30 | 44 | **31.0** | **3.67** | **Cao** | **Công việc ẩn:** Lập trình Form hồ sơ multi-step, khung Chat AI (Quick Prompts, trích dẫn) và tích hợp đồng bộ Backend API. |
-| **1.6.1** | Lập kế hoạch và thực thi kiểm thử | M4 | Nguyễn Quang Thực | 22 | 28 | 46 | **30.0** | **4.00** | **Cao** | **Công việc ẩn:** Viết Test Plan, 30+ Test Cases, test API/AI hallucination, đo độ trễ < 6s và phối hợp Dev fix bug. |
+| **1.6.1** | Lập kế hoạch và thực thi kiểm thử | M4 | Nguyễn Quang Thực | 22 | 28 | 46 | **30.0** | **4.00** | **Cao** | **Công việc ẩn:** Viết Test Plan, 30+ Test Cases, test API/AI hallucination, đo độ trễ < 6s, phối hợp Dev sửa lỗi (bug fixing) và chỉnh sửa tài liệu kiểm thử. |
 | **1.6.2** | Khảo sát thực nghiệm người dùng | M4 | Nguyễn Tuấn Dũng | 16 | 22 | 34 | **23.0** | 3.00 | Trung bình | Thiết kế phiếu khảo sát, tổ chức UAT cho **≥ 50 HS THPT & Sinh viên**, tổng hợp thống kê mức hài lòng (mục tiêu ≥ 80%). |
-| **1.6.3** | Hoàn thiện báo cáo NCKH và bàn giao | M4 | Nguyễn Hữu Hồng Sơn | 24 | 32 | 46 | **33.0** | **3.67** | **Cao** | **Công việc ẩn:** Tổng hợp toàn văn báo cáo khoa học NCKH (~50–60 trang), thiết kế slide bảo vệ, quay/chạy demo và đóng gói repo. |
+| **1.6.3** | Hoàn thiện báo cáo NCKH và bàn giao | M4 | Nguyễn Hữu Hồng Sơn | 24 | 32 | 46 | **33.0** | **3.67** | **Cao** | **Công việc ẩn:** Tổng hợp & chỉnh sửa toàn văn báo cáo khoa học NCKH (~50–60 trang), thiết kế slide, chuẩn bị kịch bản bảo vệ, quay/chạy demo và đóng gói repo. |
 | **TỔNG** | **Toàn bộ 18 gói WBS Cấp 3** | **12 tuần** | **05 thành viên** | **310** | **414** | **632** | **433.0** | — | **6 gói Cao** | **Tổng hợp Bottom-Up 100% phạm vi In-Scope.** |
 
 ---
