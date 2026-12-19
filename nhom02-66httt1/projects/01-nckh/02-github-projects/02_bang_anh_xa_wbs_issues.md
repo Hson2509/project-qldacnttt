@@ -174,4 +174,4 @@ Theo dõi vòng đời xử lý yêu cầu thay đổi phạm vi (`CR-01`) thự
 
 | Mã CR | Mã Issue trên GitHub | Tiêu đề Issue | Nhãn (`Label`) | Gói WBS liên quan | Người đề xuất | Người xử lý / đóng | Trạng thái (`Status`) |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- | :---: |
-| `CR-01` | [`#21`](https://github.com/Hson2509/project-qldacnttt/issues/21) | `[CR-01] Yêu cầu thay đổi/bổ sung phạm vi kiểm thử và đối chiếu dữ liệu phục vụ đánh giá hệ thống` | `type:change-request` | `1.1.3` / `1.6.1` / `1.6.2` | `@quangthuc2312-collab` | `@Hson2509` | `Todo` *(Chờ PM xử lý)* |
+| `CR-01` | [`#21`](https://github.com/Hson2509/project-qldacnttt/issues/21) | `[CR-01] Yêu cầu thay đổi/bổ sung phạm vi kiểm thử và đối chiếu dữ liệu phục vụ đánh giá hệ thống` | `type:change-request` | `1.1.3` / `1.6.1` / `1.6.2` | `@quangthuc2312-collab` | `@Hson2509` | `Done` *(`Closed` — Đã phê duyệt `Approved` ngày `2026-12-14`)* |
