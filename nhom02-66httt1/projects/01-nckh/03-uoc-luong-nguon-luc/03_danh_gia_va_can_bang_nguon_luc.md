@@ -85,6 +85,19 @@
 | **`SPOF-02`** | **Giáp Văn Hùng** *(FE/UI — `4/5`)* | `1.5.1` (`#17`), `1.5.2` (`#18`), `1.5.3` (`#19`) | Toàn bộ giao diện Web Prototype chỉ có 1 người `4/5`; dồn toàn bộ vào M3 dễ gây quá tải (`171.11%`) và trễ tích hợp với QA. | 1. **Resource Leveling:** Đẩy sớm Wireframe `1.5.1` (`#17`) sang Tuần 4–5 (lúc Hùng đang rảnh `0%` ở M2) để giải phóng tải cho M3.<br>2. **Bố trí Backup:** **Lâm** làm `Backup` kỹ thuật phần kết nối tích hợp API tại `1.5.3`; khóa thiết kế sau `1.5.1` để tránh chỉnh sửa giao diện nhiều lần. |
 | **`SPOF-03`** | **Nguyễn Quang Thực** *(QA — `4/5`)* & **Nguyễn Tuấn Dũng** *(BA/Data — `4/5`)* | `1.6.1` (`#15`, $\sigma = 4.00\text{h}$) ở QA; `1.2.2` (`#7`), `1.3.2` (`#10`, $\sigma = 3.67\text{h}$) ở BA | Dồn kiểm thử & sửa lỗi vào 2 tuần cuối M4 gây nghẽn (`188.89%`) hoặc làm sạch & gán nhãn `>= 5.000` mẫu quá sức 1 người ở M2 (`172.22%`). | 1. **Shift-left Testing:** Thực kiểm thử cuốn chiếu từng API/UI và phối hợp Dev sửa lỗi ngay từ Tuần 8–10 thay vì chờ xong hết mới test.<br>2. **Chia tải M2 & M4:** Chuyển `12.0h` khảo sát `1.6.2` (`#16`) cho Thực để Dũng hỗ trợ `1.3.3`; Sơn/Thực rà soát dữ liệu thô ở `1.3.1` (`#9`) đúng schema giúp giảm áp lực cho Dũng ở `1.3.2`. |
 
+### 2.3. Ma trận dự phòng nhân sự (Backup Matrix) cho cả 5 thành viên
+Nhằm đảm bảo không có bất kỳ vai trò nào bị gián đoạn khi thành viên chính bận lịch thi, ốm đau hoặc gặp sự cố đột xuất (`>= 48 giờ` không thể xử lý công việc), nhóm chốt cơ chế **Backup 2 lớp** cho đủ 5/5 thành viên:
+
+| STT | Thành viên chính | Vai trò & Mảng phụ trách | Người dự phòng chính (`Primary Backup`) | Người hỗ trợ phụ (`Secondary Backup`) | Phạm vi bàn giao & Quy trình kích hoạt |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **Nguyễn Hữu Hồng Sơn** | **PM** (`1.1.1`, `1.1.2`, `1.2.1`, `1.3.1`, `1.6.3`) | **Nguyễn Quang Thực** *(QA/Hồ sơ)* | **Nguyễn Tuấn Dũng** *(BA)* | Thực tạm quyền điều phối họp tuần, rà soát GitHub Projects & hồ sơ; Dũng hỗ trợ tổng hợp chương báo cáo NCKH. |
+| 2 | **Nguyễn Tuấn Dũng** | **BA & Dữ liệu** (`1.2.2`, `1.3.2`, `1.3.3`, `1.6.2`) | **Nguyễn Quang Thực** *(QA)* | **Nguyễn Hữu Hồng Sơn** *(PM)* | Thực tiếp nhận khảo sát/SRS & điều phối UAT (`1.6.2`); Sơn & Lâm hỗ trợ rà soát làm sạch/gán nhãn dữ liệu (`1.3.2`). |
+| 3 | **Nguyễn Đức Tùng Lâm** | **AI Agent & Backend** (`1.2.3`, `1.3.3`, `1.4.1`–`1.4.3`) | **Giáp Văn Hùng** *(FE/BE `3/5`)* | **Nguyễn Tuấn Dũng** *(Data/Chunking)* | Hùng phụ trách duy trì RESTful API CRUD (`1.4.3`) & mock endpoint; Dũng hỗ trợ chuẩn hóa dữ liệu & chunking Vector DB (`1.3.3`). |
+| 4 | **Giáp Văn Hùng** | **UI/UX & Frontend** (`1.4.3`, `1.5.1`–`1.5.3`) | **Nguyễn Đức Tùng Lâm** *(AI/BE)* | **Nguyễn Hữu Hồng Sơn** *(PM)* | Lâm hỗ trợ kỹ thuật tích hợp API vào Frontend (`1.5.3`); Sơn hỗ trợ kiểm tra giao diện & chỉnh sửa nội dung hiển thị. |
+| 5 | **Nguyễn Quang Thực** | **QA/Tester & CR** (`1.1.3`, `1.3.1`, `1.6.1`, `1.6.2`) | **Nguyễn Tuấn Dũng** *(BA)* | **Nguyễn Hữu Hồng Sơn** *(PM)* | Dũng tiếp nhận chạy Test Case & tổng hợp số liệu UAT; Sơn tạm giữ nhật ký rủi ro & theo dõi Change Request (`1.1.3`). |
+
+> **Quy tắc kích hoạt Backup:** Khi thành viên chính báo bận trước ít nhất 24h (hoặc vắng đột xuất), PM (`Sơn`) chuyển trạng thái Issue liên quan, gắn thêm `Primary Backup` vào `Assignees` trên GitHub Projects và ghi chú lý do bàn giao trực tiếp trong phần bình luận Issue.
+
 ---
 
 ## 3. Đánh Giá Tính Khả Thi (Feasibility) Có Minh Chứng Cụ Thể
