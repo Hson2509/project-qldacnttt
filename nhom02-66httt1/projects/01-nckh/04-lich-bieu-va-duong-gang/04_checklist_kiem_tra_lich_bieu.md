@@ -88,12 +88,10 @@
 | 2 | **Nguyễn Đức Tùng Lâm** *(AI/BE)* | `@ndtlam25012006-hue` | `[x]` | `docs(nhom02-66httt1): [task04] tinh toan CPM, ve so do Mermaid PDM va tinh Z-score` | [`50a4d63`](https://github.com/Hson2509/project-qldacnttt/commit/50a4d63) |
 | 3 | **Giáp Văn Hùng** *(FE/UI)* | `@hunggiap06` | `[x]` | `docs(nhom02-66httt1): [task04] gia lap tre 7 ngay, nen tien do va ve bieu do Mermaid Gantt` | [`b1c94f7`](https://github.com/Hson2509/project-qldacnttt/commit/b1c94f7) |
 | 4 | **Nguyễn Tuấn Dũng** *(BA)* | `@nguyentuandung-coder` | `[x]` | `docs(nhom02-66httt1): [task04] dong bo Schedule Baseline len GitHub Projects va bo sung bang 8.2` | [`03ad5c9`](https://github.com/Hson2509/project-qldacnttt/commit/03ad5c9) |
-| 5 | **Nguyễn Quang Thực** *(QA)* | `@quangthuc2312-collab` | `[ ]` *(Chờ commit)* | `docs(nhom02-66httt1): [task04] hoan thien checklist 15 tieu chi S01-S15 va doi chieu` | *Chờ QA tự chạy lệnh commit chuẩn bên dưới* |
+| 5 | **Nguyễn Quang Thực** *(QA)* | `@quangthuc2312-collab` | `[x]` | `docs(nhom02-66httt1): [task04] hoan thien checklist 15 tieu chi S01-S15 va doi chieu` | [`2a9ad92`](https://github.com/Hson2509/project-qldacnttt/commit/2a9ad92) |
 
-- **Dòng commit chuẩn của Nguyễn Quang Thực (QA):**
-  ```bash
-  git commit -m "docs(nhom02-66httt1): [task04] hoan thien checklist 15 tieu chi S01-S15 va doi chieu"
-  ```
+
+
 
 ---
 
