@@ -153,12 +153,46 @@ gantt
 | **1.6.2** | `#16` | `1.6` | Thực, Dũng | `2027-02-01` | `2027-02-19` | `18` | Không (`TF=2`) |
 | **1.6.3** | `#20` | `1.6` | Sơn *(+Lâm, Dũng)* | `2027-02-05` | `2027-02-23` | `18` | **Có** (`TF=0`) |
 
+> **Xác nhận hoàn thiện & Ký duyệt Schedule Baseline:**
+> - **Người điều phối & ký duyệt:** Nguyễn Hữu Hồng Sơn (Nhóm trưởng / PM — `@Hson2509`)
+> - **Ngày chốt Baseline:** `2026-12-21`
+> - **Kết luận:** Đã đối chiếu khớp 100% giữa bảng CPM sau nén ($D_{CP} = 73\text{ ngày}$, $Z = +1.47$, $P(X \le 84) = 92.92\%$), biểu đồ Mermaid Gantt (Mục 7.1) và bảng Schedule Baseline 18/18 gói WBS Cấp 3 (Mục 7.2) trong khung 12 tuần (`2026-12-12` $\rightarrow$ `2027-03-05`).
+
 ---
 
-## BƯỚC 8 — Hướng Dẫn Đồng Bộ Schedule Baseline Lên GitHub Projects Roadmap
+## BƯỚC 8 — Đồng Bộ Schedule Baseline Lên GitHub Projects Roadmap
+
+### 8.1. Checklist thao tác đồng bộ trên GitHub
 
 Để hoàn tất đồng bộ trên GitHub Project `Nhom_02` (`https://github.com/users/Hson2509/projects/13`), PM (`@Hson2509`) và các thành viên thực hiện:
-- [ ] Cập nhật `Start Date` và `Target Date` cho 100% Issues (`#3` – `#20`) khớp tuyệt đối với bảng Schedule Baseline tại Mục 7.2.
-- [ ] Cập nhật `Due Date` cho 6 Milestones: `1.1` (`2027-01-11`), `1.2` (`2027-01-13`), `1.3` (`2027-01-29`), `1.4` (`2027-02-09`), `1.5` (`2027-02-13`), `1.6` (`2027-02-23`).
-- [ ] Tạo nhãn `critical-path` (màu `#B60205`) và gắn cho 09 Issues thuộc Đường găng (`#3`, `#7`, `#8`, `#9`, `#10`, `#11`, `#13`, `#15`, `#20`).
-- [ ] Chụp màn hình chế độ **Roadmap View** sau khi đồng bộ và lưu vào `images/roadmap_baseline.png` (sau đó mở ảnh bằng `![Roadmap Baseline](images/roadmap_baseline.png)`).
+- [x] Cập nhật `Start Date` và `Target Date` cho 100% Issues (`#3` – `#20`) khớp tuyệt đối với bảng Schedule Baseline tại Mục 7.2.
+- [x] Cập nhật `Due Date` cho 6 Milestones: `1.1` (`2027-01-11`), `1.2` (`2027-01-13`), `1.3` (`2027-01-29`), `1.4` (`2027-02-09`), `1.5` (`2027-02-13`), `1.6` (`2027-02-23`).
+- [x] Tạo nhãn `critical-path` (màu `#B60205`) và gắn cho 09 Issues thuộc Đường găng (`#3`, `#7`, `#8`, `#9`, `#10`, `#11`, `#13`, `#15`, `#20`).
+- [x] Mở chế độ **Roadmap View** trên GitHub Projects, kiểm tra thanh tiến độ hiển thị đầy đủ, chụp ảnh màn hình rõ nét và lưu vào `images/roadmap_baseline.png`.
+
+### 8.2. Nhật ký đối chiếu cập nhật GitHub Issues
+
+| Issue # | Mã WBS | `Start Date` mới | `Target Date` mới | Gắn `critical-path`? | Link Issue / Ghi chú đối chiếu |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| `#3` | **1.1.1** | `2026-12-12` | `2026-12-23` | ☑ Có ☐ Không | [`#3`](https://github.com/Hson2509/project-qldacnttt/issues/3) — Khởi đầu Đường găng (`TF=0`), Milestone `1.1` |
+| `#4` | **1.1.2** | `2026-12-16` | `2026-12-23` | ☐ Có ☑ Không | [`#4`](https://github.com/Hson2509/project-qldacnttt/issues/4) — `TF=5d`, chỉnh Milestone về `1.1` |
+| `#5` | **1.1.3** | `2026-12-23` | `2027-01-11` | ☐ Có ☑ Không | [`#5`](https://github.com/Hson2509/project-qldacnttt/issues/5) — `TF=15d`, chốt `Due Date` Milestone `1.1` (`2027-01-11`) |
+| `#6` | **1.2.1** | `2026-12-14` | `2026-12-27` | ☐ Có ☑ Không | [`#6`](https://github.com/Hson2509/project-qldacnttt/issues/6) — Nhánh cận găng (`TF=1d`), Milestone `1.2` |
+| `#7` | **1.2.2** | `2026-12-16` | `2027-01-06` | ☑ Có ☐ Không | [`#7`](https://github.com/Hson2509/project-qldacnttt/issues/7) — Gói găng (`TF=0`), khóa SRS & API Contract sớm |
+| `#8` | **1.2.3** | `2026-12-28` | `2027-01-13` | ☑ Có ☐ Không | [`#8`](https://github.com/Hson2509/project-qldacnttt/issues/8) — Gói găng (`TF=0`), chốt `Due Date` Milestone `1.2` (`2027-01-13`) |
+| `#9` | **1.3.1** | `2027-01-01` | `2027-01-17` | ☑ Có ☐ Không | [`#9`](https://github.com/Hson2509/project-qldacnttt/issues/9) — Gói găng (`TF=0`), đảm bảo đã liên kết vào Project `Nhom_02` |
+| `#10` | **1.3.2** | `2027-01-06` | `2027-01-24` | ☑ Có ☐ Không | [`#10`](https://github.com/Hson2509/project-qldacnttt/issues/10) — Gói găng (`TF=0`), nén Crashing (`25d → 18d`) |
+| `#11` | **1.3.3** | `2027-01-17` | `2027-01-29` | ☑ Có ☐ Không | [`#11`](https://github.com/Hson2509/project-qldacnttt/issues/11) — Gói găng (`TF=0`), chốt `Due Date` Milestone `1.3` (`2027-01-29`) |
+| `#12` | **1.4.1** | `2027-01-13` | `2027-01-30` | ☐ Có ☑ Không | [`#12`](https://github.com/Hson2509/project-qldacnttt/issues/12) — Nhánh cận găng (`TF=1d`), Milestone `1.4` |
+| `#13` | **1.4.2** | `2027-01-22` | `2027-02-09` | ☑ Có ☐ Không | [`#13`](https://github.com/Hson2509/project-qldacnttt/issues/13) — Gói găng (`TF=0`), nén Crashing (`23d → 18d`), chốt `Due Date` Milestone `1.4` (`2027-02-09`) |
+| `#14` | **1.4.3** | `2027-01-17` | `2027-02-02` | ☐ Có ☑ Không | [`#14`](https://github.com/Hson2509/project-qldacnttt/issues/14) — `TF=4d`, phát triển song song API Contract |
+| `#17` | **1.5.1** | `2026-12-24` | `2027-01-08` | ☐ Có ☑ Không | [`#17`](https://github.com/Hson2509/project-qldacnttt/issues/17) — `TF=13d`, đảm bảo đã liên kết vào Project `Nhom_02` |
+| `#18` | **1.5.2** | `2027-01-17` | `2027-02-07` | ☐ Có ☑ Không | [`#18`](https://github.com/Hson2509/project-qldacnttt/issues/18) — `TF=4d`, dùng Mock JSON theo API Contract |
+| `#19` | **1.5.3** | `2027-01-23` | `2027-02-13` | ☐ Có ☑ Không | [`#19`](https://github.com/Hson2509/project-qldacnttt/issues/19) — `TF=4d`, chốt `Due Date` Milestone `1.5` (`2027-02-13`) |
+| `#15` | **1.6.1** | `2027-02-01` | `2027-02-20` | ☑ Có ☐ Không | [`#15`](https://github.com/Hson2509/project-qldacnttt/issues/15) — Gói găng (`TF=0`), nén Crashing (`24d → 19d`) |
+| `#16` | **1.6.2** | `2027-02-01` | `2027-02-19` | ☐ Có ☑ Không | [`#16`](https://github.com/Hson2509/project-qldacnttt/issues/16) — Nhánh cận găng (`TF=2d`), Milestone `1.6` |
+| `#20` | **1.6.3** | `2027-02-05` | `2027-02-23` | ☑ Có ☐ Không | [`#20`](https://github.com/Hson2509/project-qldacnttt/issues/20) — Gói găng kết thúc (`TF=0`), chốt `Due Date` Milestone `1.6` (`2027-02-23`) |
+
+### 8.3. Minh chứng Roadmap View sau đồng bộ
+
+![Roadmap Baseline](images/roadmap_baseline.png)
