@@ -20,7 +20,7 @@ $$D_{\text{tuần}} = \frac{E_{\text{gói}}}{\sum \text{Giờ khả dụng/tuầ
 
 Trong đó quỹ giờ khả dụng thực tế từ tệp `01_co_cau_va_nang_luc_nguon_luc.md`: **Sơn (PM), Dũng (BA), Hùng (FE/UI), Thực (QA)** = `9.0 h/tuần`; **Lâm (AI/BE)** = `10.5 h/tuần`.
 
-*(Ghi chú: Tệp `01_quan_he_phu_thuoc_va_thoi_luong.md` sẽ đồng bộ các giá trị $D$ và quan hệ PDM dưới đây; toàn bộ 18 gói WBS Cấp 3 tạo thành đồ thị có hướng không chu trình — **DAG** hợp lệ, không vòng lặp, không nút mồ côi.)*
+*(Ghi chú: Toàn bộ các giá trị $D$ và quan hệ PDM dưới đây đã được đồng bộ 100% với tệp `01_quan_he_phu_thuoc_va_thoi_luong.md`; toàn bộ 18 gói WBS Cấp 3 tạo thành đồ thị có hướng không chu trình — **DAG** hợp lệ, không vòng lặp, không nút mồ côi.)*
 
 ---
 

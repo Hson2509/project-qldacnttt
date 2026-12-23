@@ -26,7 +26,7 @@
 | Cây WBS 3 cấp (100% In-Scope) | `../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` | `[x]` | Đủ 18 gói WBS Cấp 3 (`1.1.1` – `1.6.3`) |
 | GitHub Issues khớp 1-1 WBS Cấp 3 | `../02-github-projects/02_bang_anh_xa_wbs_issues.md` | `[x]` | Issues `#3` – `#20` + 6 Milestones (`1.1` – `1.6`) |
 | Bảng Available Hours & lịch tuần thi | `../03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` | `[x]` | `Focus Factor = 0.75`, tổng `558.0h` |
-| Bảng PERT đầy đủ $E$, $\sigma$ | `../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` | `[x]` | $\sum E = 433.0\text{h}$, $\sigma_{\text{tổng}} = 13.16\text{h}$ |
+| Bảng PERT đầy đủ $E$, $\sigma$ | `../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` | `[x]` | $\sum E = 433.0\text{h}$, $\sigma_{\text{tổng}} = 13.15\text{h}$ |
 | Bảng phân công sau cân bằng tải | `../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` | `[x]` | `0/5` người quá tải (`74.07% – 80.56%`) |
 
 ---
@@ -56,58 +56,62 @@
 
 ### 1.3. Phiếu quy đổi Effort → Duration cho 100% 18 gói WBS Cấp 3 (`#3` – `#20`)
 
+*(Quy ước thống nhất với tệp `02` để lập bảng CPM gốc trước nén: các gói có nhiều thành viên phối hợp sau cân bằng tải như `1.2.1`, `1.3.1`, `1.3.3`, `1.4.3`, `1.6.2` sử dụng định mức quỹ giờ/tuần của người chủ trì kỹ thuật chính theo bảng PERT gốc TH3 để bảo toàn biên an toàn trước khi áp dụng Crashing ở Bước 6.)*
+
 | Mã WBS | Issue # | Tên gói công việc | Phụ trách (`R`) | Effort $E$ (h) | Quỹ giờ/tuần (h/w) | $D_{\text{tuần}}$ (tuần) | Trùng thi? | $D$ (ngày) |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **1.1.1** | `#3` | Xác định mục tiêu, phạm vi và kế hoạch | Sơn | `14.0` | `9.0` | `1.56` | Không | **`11`** |
 | **1.1.2** | `#4` | Thiết lập môi trường làm việc nhóm & Git | Sơn | `9.0` | `9.0` | `1.00` | Không | **`7`** |
 | **1.1.3** | `#5` | Giám sát tiến độ, rủi ro và kiểm soát phạm vi | Thực | `24.0` | `9.0` | `2.67` | Có *(rải 12w)* | **`19`** |
-| **1.2.1** | `#6` | Nghiên cứu tổng quan & mô hình liên quan | Sơn | `19.0` | `9.0` | `2.11` | Không | **`15`** |
+| **1.2.1** | `#6` | Nghiên cứu tổng quan & mô hình liên quan | Lâm *(cùng Sơn)* | `19.0` | `10.5` | `1.81` | Không | **`13`** |
 | **1.2.2** | `#7` | Thu thập yêu cầu & viết đặc tả SRS | Dũng | `27.0` | `9.0` | `3.00` | Không | **`21`** |
 | **1.2.3** | `#8` | Thiết kế kiến trúc hệ thống & CSDL | Lâm | `23.0` | `10.5` | `2.19` | Không | **`16`** |
-| **1.3.1** | `#9` | Xây dựng công cụ & thu thập dữ liệu | Thực + Sơn | `24.0` | `18.0` (`9.0+9.0`) | `1.33` | Có *(Tuần 4)* | **`10`** |
+| **1.3.1** | `#9` | Xây dựng công cụ & thu thập dữ liệu | Lâm *(chuyển Thực + Sơn)* | `24.0` | `10.5` | `2.29` | Có *(Tuần 4)* | **`16`** |
 | **1.3.2** | `#10` | Làm sạch, chuẩn hóa & gán nhãn 15 ngành | Dũng | `31.0` | `9.0` | `3.44` | Có *(Tuần 4–5)* | **`25`** |
-| **1.3.3** | `#11` | Tạo embedding và nạp Vector Database | Dũng + Lâm | `17.0` | `19.5` (`9.0+10.5`) | `0.87` | Có *(Tuần 5)* | **`7`** |
+| **1.3.3** | `#11` | Tạo embedding và nạp Vector Database | Lâm *(cùng Dũng)* | `17.0` | `10.5` | `1.62` | Có *(Tuần 5)* | **`12`** |
 | **1.4.1** | `#12` | Xây dựng các Tools cho AI Agent | Lâm | `25.0` | `10.5` | `2.38` | Không | **`17`** |
 | **1.4.2** | `#13` | Lập trình điều phối AI Agent (RAG) | Lâm | `34.0` | `10.5` | `3.24` | Không | **`23`** |
-| **1.4.3** | `#14` | Phát triển RESTful API Backend | Lâm + Hùng | `23.0` | `19.5` (`10.5+9.0`) | `1.18` | Không | **`9`** |
+| **1.4.3** | `#14` | Phát triển RESTful API Backend | Lâm *(cùng Hùng)* | `23.0` | `10.5` | `2.19` | Không | **`16`** |
 | **1.5.1** | `#17` | Thiết kế Wireframe và UI/UX Prototype | Hùng | `19.0` | `9.0` | `2.11` | Có *(Tuần 4–5)* | **`15`** |
 | **1.5.2** | `#18` | Xây dựng Dashboard xu hướng ngành nghề | Hùng | `27.0` | `9.0` | `3.00` | Không | **`21`** |
 | **1.5.3** | `#19` | Xây dựng giao diện Chat AI & tích hợp API | Hùng | `31.0` | `9.0` | `3.44` | Không | **`25`** |
 | **1.6.1** | `#15` | Lập kế hoạch và thực thi kiểm thử | Thực | `30.0` | `9.0` | `3.33` | Có *(Tuần 11)* | **`24`** |
-| **1.6.2** | `#16` | Khảo sát thực nghiệm >= 50 người dùng | Thực + Dũng | `23.0` | `18.0` (`9.0+9.0`) | `1.28` | Có *(Tuần 11)* | **`9`** |
+| **1.6.2** | `#16` | Khảo sát thực nghiệm >= 50 người dùng | Dũng *(cùng Thực)* | `23.0` | `9.0` | `2.56` | Có *(Tuần 11)* | **`18`** |
 | **1.6.3** | `#20` | Hoàn thiện báo cáo NCKH và bàn giao | Sơn | `33.0` | `9.0` | `3.67` | Có *(Tuần 11–12)* | **`26`** |
 
 ---
 
 ## BƯỚC 2 — Thiết Lập Quan Hệ Phụ Thuộc PDM Và Kiểm Tra DAG
 
-### 2.1. Tham chiếu loại quan hệ PDM áp dụng
-- **`FS` (Finish-to-Start):** Gói sau bắt đầu khi gói trước kết thúc (ví dụ: `1.5.1` khóa Wireframe → `1.5.2` code Dashboard).
+### 2.1. Tham chiếu 4 loại quan hệ PDM và Lead/Lag áp dụng
+- **`FS` (Finish-to-Start):** Gói sau bắt đầu khi gói trước kết thúc (ví dụ: `1.5.1` khóa Wireframe → `1.5.2` code Dashboard; hoặc `1.4.2` → `1.6.1` với Lead `-10d`).
 - **`SS` (Start-to-Start) + Lag:** Gói sau bắt đầu song song sau khi gói trước khởi động được `k` ngày (ví dụ: `1.3.1` thu thập dữ liệu được 5 ngày → `1.3.2` bắt đầu làm sạch cuốn chiếu).
-- **`FF` (Finish-to-Finish) + Lag:** Gói sau chỉ hoàn tất sau khi gói trước hoàn tất (ví dụ: `1.6.3` báo cáo NCKH hoàn tất sau khi có kết quả `1.6.1` và `1.6.2`).
+- **`FF` (Finish-to-Finish) + Lag:** Gói sau chỉ hoàn tất sau khi gói trước hoàn tất (ví dụ: `1.6.3` báo cáo NCKH hoàn tất sau khi có kết quả `1.6.2` với Lag `+4d`).
+- **`SF` (Start-to-Finish):** Gói sau kết thúc khi gói trước bắt đầu (hiếm gặp trong dự án phát triển mới; không phát sinh trong mạng công việc của nhóm).
+- **`Lead (-)` / `Lag (+)`:** Chạy sớm (`-`) hoặc chờ trễ (`+`) theo ngày lịch giữa hai công việc phụ thuộc.
 
-### 2.2. Phiếu lập bảng phụ thuộc kỹ thuật PDM (100% 18 gói WBS Cấp 3)
+### 2.2. Phiếu lập bảng phụ thuộc kỹ thuật PDM (100% 18 gói WBS Cấp 3 — đồng bộ với CPM `02`)
 
 | Mã WBS | Tên gói công việc | Tiền nhiệm (`Predecessors`) | Loại (`FS/SS/FF/SF`) | Lead / Lag | Lý do phụ thuộc kỹ thuật |
 | :---: | :--- | :---: | :---: | :---: | :--- |
 | **1.1.1** | Xác định mục tiêu, phạm vi và kế hoạch | `—` *(Khởi đầu)* | `—` | `0` | Gói mở đầu dự án (Ngày 0 = `2026-12-12`) |
-| **1.1.2** | Thiết lập môi trường làm việc nhóm & Git | `1.1.1` | `SS` | `0` | Khởi tạo kho Fork/Projects song song khi lập phạm vi |
-| **1.1.3** | Giám sát tiến độ, rủi ro và kiểm soát phạm vi | `1.1.2` | `SS` | `0` | Giám sát tiến độ & rủi ro ngay khi có bảng GitHub Projects |
-| **1.2.1** | Nghiên cứu tổng quan & mô hình liên quan | `1.1.1` | `SS` | `+2d` | Đọc tổng quan tài liệu AI/RAG sau khi chốt tên đề tài |
-| **1.2.2** | Thu thập yêu cầu & viết đặc tả SRS | `1.1.1` | `SS` | `+4d` | Khảo sát & viết SRS ngay khi chốt mục tiêu SMART & In-Scope |
-| **1.2.3** | Thiết kế kiến trúc hệ thống & CSDL | `1.2.2` | `SS` | `+5d` | Phác thảo ERD & API Contract khi SRS định hình xong Use Case |
-| **1.3.1** | Xây dựng công cụ & thu thập dữ liệu | `1.2.3` | `SS` | `+4d` | Bắt đầu thu thập dữ liệu thô khi có schema CSDL sơ bộ |
+| **1.1.2** | Thiết lập môi trường làm việc nhóm & Git | `1.1.1` | `SS` | `+4d` | Khởi tạo kho Fork/Projects sau 4 ngày khi khung phạm vi sơ bộ đã hình thành |
+| **1.1.3** | Giám sát tiến độ, rủi ro và phạm vi | `1.1.1` | `FS` | `0` | Giám sát tiến độ, rủi ro & Change Log chính thức sau khi chốt mục tiêu và kế hoạch `1.1.1` |
+| **1.2.1** | Nghiên cứu tổng quan & mô hình liên quan | `1.1.1` | `SS` | `+4d` | Đọc tổng quan tài liệu AI/RAG sau khi chốt tên đề tài và phạm vi sơ bộ |
+| **1.2.2** | Thu thập yêu cầu & viết đặc tả SRS | `1.1.1` | `SS` | `+4d` | Khảo sát & viết SRS song song sau khi chốt mục tiêu SMART & In-Scope sơ bộ |
+| **1.2.3** | Thiết kế kiến trúc hệ thống & CSDL | `1.1.2`, `1.2.1`, `1.2.2` | `FS` / `SS` | `0` (`1.1.2`, `1.2.1`); `+16d` (`1.2.2`) | Cần xong môi trường Git (`1.1.2`), tổng quan kiến trúc RAG (`1.2.1`) và phần lớn SRS (`1.2.2`) |
+| **1.3.1** | Xây dựng công cụ & thu thập dữ liệu | `1.2.3` | `SS` | `+4d` | Bắt đầu thu thập dữ liệu thô khi có schema CSDL sơ bộ sau 4 ngày thiết kế |
 | **1.3.2** | Làm sạch, chuẩn hóa & gán nhãn 15 ngành | `1.3.1` | `SS` | `+5d` | Làm sạch cuốn chiếu các lô dữ liệu thô sau 5 ngày thu thập |
-| **1.3.3** | Tạo embedding và nạp Vector Database | `1.3.2` | `SS` | `+18d` | Nạp Vector DB khi phần lớn `>= 5.000` mẫu đã làm sạch |
-| **1.4.1** | Xây dựng các Tools cho AI Agent | `1.3.3`, `1.2.3` | `FS` | `0` | Cần Vector DB (`1.3.3`) và kiến trúc Tool-calling (`1.2.3`) xong |
-| **1.4.2** | Lập trình điều phối AI Agent (RAG) | `1.4.1` | `SS` | `+7d` | Ghép nối LangChain/LangGraph khi các Tools cốt lõi đã chạy |
-| **1.4.3** | Phát triển RESTful API Backend | `1.4.1` | `SS` | `+7d` | Xây dựng API endpoints song song cùng lõi điều phối AI Agent |
-| **1.5.1** | Thiết kế Wireframe và UI/UX Prototype | `1.2.2` | `SS` | `+12d` | Thiết kế UI/UX song song khi SRS hoàn tất luồng người dùng |
-| **1.5.2** | Xây dựng Dashboard xu hướng ngành nghề | `1.5.1`, `1.3.2` | `FS` | `0` | Cần Wireframe đã khóa (`1.5.1`) và số liệu 15 ngành (`1.3.2`) |
-| **1.5.3** | Xây dựng giao diện Chat AI & tích hợp API | `1.5.2` (`FS`), `1.4.3` (`SS`) | `FS` / `SS` | `+5d` *(từ `1.4.3`)* | Có khung giao diện (`1.5.2`) & API `/chat` (`1.4.3`) để tích hợp |
-| **1.6.1** | Lập kế hoạch và thực thi kiểm thử | `1.4.2`, `1.5.3` | `SS` | `+5d` *(từ `1.5.3`)* | Kiểm thử cuốn chiếu API/UI và độ trễ `< 6s` giai đoạn tích hợp |
-| **1.6.2** | Khảo sát thực nghiệm >= 50 người dùng | `1.6.1` | `SS` | `+12d` | Mở khảo sát UAT sau khi xử lý xong các lỗi nghiêm trọng vòng 1 |
-| **1.6.3** | Hoàn thiện báo cáo NCKH và bàn giao | `1.2.1`, `1.1.3`, `1.6.1`, `1.6.2` | `FF` *(với `1.6.1`, `1.6.2`)* | `+2d` | Tổng hợp số liệu kiểm thử, UAT và đóng gói báo cáo NCKH cuối |
+| **1.3.3** | Tạo embedding và nạp Vector Database | `1.3.2` | `SS` | `+14d` | Nạp Vector DB cuốn chiếu khi phần lớn mẫu dữ liệu đã được làm sạch và gán nhãn |
+| **1.4.1** | Xây dựng các Tools cho AI Agent | `1.2.3` | `FS` | `0` | Cần chốt hoàn toàn kiến trúc hệ thống, API Contract & Tool-calling schema (`1.2.3`) |
+| **1.4.2** | Lập trình điều phối AI Agent (RAG) | `1.3.3`, `1.4.1` | `SS` | `+5d` (`1.3.3`); `+10d` (`1.4.1`) | Ghép nối LangChain/LangGraph khi Vector DB đã nạp lô đầu và các Tools cốt lõi đã chạy |
+| **1.4.3** | Phát triển RESTful API Backend | `1.4.1` | `SS` | `+7d` | Xây dựng API endpoints song song sau khi các module Tools cốt lõi hoàn thiện phần khung |
+| **1.5.1** | Thiết kế Wireframe và UI/UX Prototype | `1.2.2` | `SS` | `+10d` | Thiết kế UI/UX song song khi SRS hoàn tất đặc tả các luồng màn hình người dùng |
+| **1.5.2** | Xây dựng Dashboard xu hướng ngành nghề | `1.3.2`, `1.4.3`, `1.5.1` | `SS` / `FS` | `+14d` (`1.3.2`); `0` (`1.4.3`, `1.5.1`) | Cần Wireframe đã khóa (`1.5.1`), bộ API Backend khởi động (`1.4.3`) và số liệu 15 ngành (`1.3.2`) |
+| **1.5.3** | Xây dựng giao diện Chat AI & tích hợp API | `1.4.3`, `1.5.2` | `SS` | `+7d` (`1.4.3`); `+10d` (`1.5.2`) | Tích hợp giao diện Chat AI khi Backend API (`/chat`) và khung Dashboard Frontend đã sẵn sàng |
+| **1.6.1** | Lập kế hoạch và thực thi kiểm thử | `1.1.3`, `1.4.2`, `1.5.3` | `SS` / `FS` / `FF` | `+30d` (`1.1.3`); `-10d` (`1.4.2`); `+5d` (`1.5.3`) | Kiểm thử cuốn chiếu API/AI từ cuối giai đoạn `1.4.2` (Lead `-10d`) và chỉ kết thúc sau khi hoàn tất tích hợp UI `1.5.3` |
+| **1.6.2** | Khảo sát thực nghiệm >= 50 người dùng | `1.6.1` | `SS` | `+10d` | Mở khảo sát UAT sau 10 ngày kiểm thử khi các lỗi nghiêm trọng vòng 1 đã được xử lý |
+| **1.6.3** | Hoàn thiện báo cáo NCKH và bàn giao | `1.6.1`, `1.6.2` | `SS` / `FF` | `+8d` (`1.6.1`); `+4d` (`1.6.2`) | Bắt đầu đóng gói báo cáo song song giai đoạn kiểm thử (`SS+8d`) và chỉ hoàn tất sau kết quả UAT (`FF+4d`) |
 
 ### 2.3. Kiểm tra tính hợp lệ của mạng công việc (DAG)
 - `[x]` **Không tồn tại vòng lặp (Cycle):** Toàn bộ quan hệ đi xuôi chiều từ `1.1` → `1.2` → `1.3` → `1.4/1.5` → `1.6`.
