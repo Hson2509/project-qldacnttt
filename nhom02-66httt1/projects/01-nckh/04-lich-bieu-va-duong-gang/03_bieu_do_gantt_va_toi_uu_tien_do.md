@@ -48,7 +48,7 @@
 | Thành viên | Vai trò | Quỹ giờ khả dụng (12w) | Giờ công sau cân bằng (TH3) | Giờ Crashing bổ sung | Tổng giờ mới | `Utilization (%)` mới | Trạng thái (`<= 100%`) |
 | :--- | :---: | :---: | :---: | :--- | :---: | :---: | :--- |
 | **Nguyễn Hữu Hồng Sơn** | PM | `108.0h` | `85.0h` (`78.70%`) | `+4.0h` (hỗ trợ `1.3.2`) | **`89.0h`** | **`82.41%`** | **Đạt** *(Tối ưu)* |
-| **Nguyễn Tuấn Dũng** | BA | `108.0h` | `83.0h` (`76.85%`) | `+5.0h` (`1.6.1`) + `+4.0h` (`1.6.3`) | **`92.0h`** | **`85.19%`** | **Đạt** *(Cận tối ưu)* |
+| **Nguyễn Tuấn Dũng** | BA | `108.0h` | `83.0h` (`76.85%`) | `+5.0h` (`1.6.1`) + `+4.0h` (`1.6.3`) | **`92.0h`** | **`85.19%`** | **Đạt** *(Cận biên)* |
 | **Nguyễn Đức Tùng Lâm** | AI/BE | `126.0h` | `98.0h` (`77.78%`) | `+4.0h` (hỗ trợ `1.6.3`) | **`102.0h`** | **`80.95%`** | **Đạt** *(Tối ưu)* |
 | **Giáp Văn Hùng** | FE/UI | `108.0h` | `87.0h` (`80.56%`) | `+6.0h` (test prompt `1.4.2`) | **`93.0h`** | **`86.11%`** | **Đạt** *(An toàn `< 100%`)* |
 | **Nguyễn Quang Thực** | QA | `108.0h` | `80.0h` (`74.07%`) | `+5.0h` (hỗ trợ `1.3.2`) | **`85.0h`** | **`78.70%`** | **Đạt** *(Tối ưu)* |
@@ -196,3 +196,16 @@ gantt
 ### 8.3. Minh chứng Roadmap View sau đồng bộ
 
 ![Roadmap Baseline](images/roadmap_baseline.png)
+
+---
+
+## MỤC 10.4 — Phiếu Nghiệm Thu Nhanh Bài Thực Hành 04 (Thang Điểm 10.0)
+
+| STT | Hạng mục đánh giá nghiệm thu | Điểm tối đa | Nhóm tự chấm | Xác nhận giảng viên |
+| :---: | :--- | :---: | :---: | :---: |
+| 1 | Quy đổi Effort $\rightarrow$ Duration đúng công suất sinh viên & Quan hệ PDM hợp lệ (DAG) | `2.0` | `2.0` | *(Chờ xác nhận)* |
+| 2 | Tính đúng CPM (`ES, EF, LS, LF, TF, FF`), xác định Đường găng & sơ đồ Mermaid PDM | `3.0` | `3.0` | *(Chờ xác nhận)* |
+| 3 | Phân tích PERT–CPM ($\sigma_{CP}$, Z-score) & Giả lập nén tiến độ (Fast Tracking / Crashing) | `2.0` | `2.0` | *(Chờ xác nhận)* |
+| 4 | Biểu đồ Mermaid Gantt khớp CPM & Đồng bộ GitHub Roadmap + nhãn `critical-path` | `1.5` | `1.5` | *(Chờ xác nhận)* |
+| 5 | Checklist `S01–S15` đầy đủ minh chứng & Kỷ luật Git (`[task04]`, `100%` thành viên) | `1.5` | `1.5` | *(Chờ xác nhận)* |
+| **Tổng** | **Tổng điểm Bài thực hành 04** | **`10.0`** | **`10.0`** | *(Chờ xác nhận)* |
